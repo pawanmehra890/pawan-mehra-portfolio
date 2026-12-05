@@ -16,10 +16,9 @@ import { projects } from '../data/portfolioData';
 import ProjectBlueprint from './ProjectBlueprint';
 
 const filterTabs = [
-  { id: 'all', label: 'All Projects' },
-  { id: 'enterprise', label: 'Enterprise Platforms' },
-  { id: 'live', label: 'Web & UI Builds' },
-  { id: 'ai', label: 'AI & Full-Stack' }
+  { id: 'all', label: 'All' },
+  { id: 'frontend', label: 'Frontend' },
+  { id: 'backend', label: 'Backend' }
 ];
 
 const LIKES_STORAGE_KEY = 'pawan_portfolio_likes_v1';
