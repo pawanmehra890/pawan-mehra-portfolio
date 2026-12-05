@@ -16,6 +16,7 @@ export const profile = {
     'Full Stack Engineer',
     'React.js & Next.js Architect',
     'Node.js, Express & MongoDB',
+    'Gen AI, RAG & LangChain',
     'IBM Sterling OMS Specialist'
   ],
   quickMetrics: [
@@ -74,8 +75,15 @@ export const skillCategories = [
     id: 'backend',
     title: 'Backend & Databases',
     accent: 'from-emerald-400 via-cyan-400 to-indigo-500',
-    fullWidth: true,
-    items: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'RESTful APIs']
+    featured: true,
+    items: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'FastAPI', 'RESTful APIs']
+  },
+  {
+    id: 'ai',
+    title: 'Gen AI & LLM Engineering',
+    accent: 'from-violet-400 via-fuchsia-400 to-cyan-400',
+    featured: true,
+    items: ['Gen AI', 'RAG', 'LLMs', 'Vector DB', 'LangChain', 'FastAPI', 'Google Gemini API']
   }
 ];
 

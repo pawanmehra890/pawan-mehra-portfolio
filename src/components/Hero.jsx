@@ -263,7 +263,13 @@ export default function Hero() {
                   <span className="text-amber-300">&apos;React Query&apos;</span>],{'\n'}
                   {'  '}backend: [<span className="text-amber-300">&apos;Node.js&apos;</span>,{' '}
                   <span className="text-amber-300">&apos;Express.js&apos;</span>,{' '}
-                  <span className="text-amber-300">&apos;MongoDB&apos;</span>],{'\n'}
+                  <span className="text-amber-300">&apos;MongoDB&apos;</span>,{' '}
+                  <span className="text-amber-300">&apos;FastAPI&apos;</span>],{'\n'}
+                  {'  '}aiStack: [<span className="text-amber-300">&apos;Gen AI&apos;</span>,{' '}
+                  <span className="text-amber-300">&apos;RAG&apos;</span>,{' '}
+                  <span className="text-amber-300">&apos;LLMs&apos;</span>,{' '}
+                  <span className="text-amber-300">&apos;Vector DB&apos;</span>,{' '}
+                  <span className="text-amber-300">&apos;LangChain&apos;</span>],{'\n'}
                   {'  '}degree: <span className="text-emerald-300">&apos;BCA (IGNOU, 2026)&apos;</span>,{'\n'}
                   {'  '}location: <span className="text-cyan-300">&apos;Noida, India&apos;</span>{'\n'}
                   {'}'};

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Boxes, Code2, Database, Gauge, Layers, Network, Wrench } from 'lucide-react';
+import { Boxes, Code2, Database, Gauge, Layers, Network, Sparkles, Wrench } from 'lucide-react';
 import { skillCategories } from '../data/portfolioData';
 
 const iconMap = {
@@ -9,7 +9,8 @@ const iconMap = {
   performance: Gauge,
   integration: Network,
   tools: Wrench,
-  backend: Database
+  backend: Database,
+  ai: Sparkles
 };
 
 const containerVariants = {
@@ -29,7 +30,48 @@ const cardVariants = {
   }
 };
 
+function SkillCard({ cat }) {
+  const Icon = iconMap[cat.id] || Code2;
+  return (
+    <motion.div
+      variants={cardVariants}
+      whileHover={{ y: -5 }}
+      className="group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0b101c]/80 p-6 backdrop-blur-xl transition-colors hover:border-cyan-400/35"
+    >
+      <div
+        className={`absolute top-0 right-0 left-0 h-1 bg-gradient-to-r ${cat.accent} opacity-50 transition-opacity group-hover:opacity-100`}
+      />
+
+      <div className="mb-5 flex items-center gap-3">
+        <div
+          className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${cat.accent} p-[1px]`}
+        >
+          <div className="flex h-full w-full items-center justify-center rounded-[15px] bg-[#0b101c]">
+            <Icon className="h-5 w-5 text-white" />
+          </div>
+        </div>
+        <h3 className="font-display text-lg font-semibold text-white">{cat.title}</h3>
+      </div>
+
+      <div className="flex flex-wrap gap-2">
+        {cat.items.map((skill) => (
+          <motion.span
+            key={skill}
+            whileHover={{ scale: 1.05 }}
+            className="rounded-xl border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-200"
+          >
+            {skill}
+          </motion.span>
+        ))}
+      </div>
+    </motion.div>
+  );
+}
+
 export default function SkillsSection() {
+  const coreCategories = skillCategories.filter((c) => !c.featured);
+  const featuredCategories = skillCategories.filter((c) => c.featured);
+
   return (
     <section id="skills" className="relative z-10 mx-auto max-w-6xl px-4 py-24 sm:px-6">
       <motion.div
@@ -46,7 +88,7 @@ export default function SkillsSection() {
           Engineering Stack &amp; Core Capabilities
         </h2>
         <p className="mt-3 max-w-2xl text-slate-400">
-          Production-tested across enterprise OMS platforms, high-traffic e-commerce storefronts, and AI-enabled web applications.
+          Production-tested across enterprise OMS platforms, full-stack Node/MongoDB services, and Gen AI / RAG applications.
         </p>
       </motion.div>
 
@@ -57,47 +99,21 @@ export default function SkillsSection() {
         viewport={{ once: true, amount: 0.15 }}
         className="grid gap-5 md:grid-cols-2 lg:grid-cols-3"
       >
-        {skillCategories.map((cat) => {
-          const Icon = iconMap[cat.id] || Code2;
-          return (
-            <motion.div
-              key={cat.id}
-              variants={cardVariants}
-              whileHover={{ y: -5 }}
-              className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0b101c]/80 p-6 backdrop-blur-xl transition-colors hover:border-cyan-400/35 ${
-                cat.fullWidth ? 'md:col-span-2 lg:col-span-3' : ''
-              }`}
-            >
-              {/* Top hover glow bar */}
-              <div
-                className={`absolute top-0 right-0 left-0 h-1 bg-gradient-to-r ${cat.accent} opacity-50 transition-opacity group-hover:opacity-100`}
-              />
+        {coreCategories.map((cat) => (
+          <SkillCard key={cat.id} cat={cat} />
+        ))}
+      </motion.div>
 
-              <div className="mb-5 flex items-center gap-3">
-                <div
-                  className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${cat.accent} p-[1px]`}
-                >
-                  <div className="flex h-full w-full items-center justify-center rounded-[15px] bg-[#0b101c]">
-                    <Icon className="h-5 w-5 text-white" />
-                  </div>
-                </div>
-                <h3 className="font-display text-lg font-semibold text-white">{cat.title}</h3>
-              </div>
-
-              <div className="flex flex-wrap gap-2">
-                {cat.items.map((skill) => (
-                  <motion.span
-                    key={skill}
-                    whileHover={{ scale: 1.05 }}
-                    className="rounded-xl border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-200"
-                  >
-                    {skill}
-                  </motion.span>
-                ))}
-              </div>
-            </motion.div>
-          );
-        })}
+      <motion.div
+        variants={containerVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.15 }}
+        className="mt-5 grid gap-5 md:grid-cols-2"
+      >
+        {featuredCategories.map((cat) => (
+          <SkillCard key={cat.id} cat={cat} />
+        ))}
       </motion.div>
     </section>
   );
