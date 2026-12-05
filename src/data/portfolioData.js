@@ -11,7 +11,7 @@ export const profile = {
   github: 'https://github.com/pawanmehra890',
   hackerrank: 'https://hackerrank.com/profile/mehrapawan070',
   summary:
-    'Full Stack Engineer with 4+ years of frontend experience (React.js, Next.js, TypeScript) and 1.5 years of backend engineering experience (Node.js, Express.js, MongoDB, PostgreSQL). Currently building enterprise order management solutions on IBM Sterling OMS for international clients. Proven expertise in RESTful API design & integration, reusable component libraries, state management (Redux Toolkit, Zustand, React Query), and performance optimization. Pursuing BCA (Expected 2026).',
+    'Full Stack Engineer with 4+ years of experience building scalable, high-performance web applications using React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, and Gen AI / RAG. Currently building enterprise order management solutions on IBM Sterling OMS for international clients. Proven expertise in RESTful API design & integration, reusable component libraries, state management (Redux Toolkit, Zustand, React Query), and performance optimization. Pursuing BCA (Expected 2026).',
   heroRoles: [
     'Full Stack Engineer',
     'React.js & Next.js Architect',
@@ -21,7 +21,7 @@ export const profile = {
   ],
   quickMetrics: [
     { label: 'Total Experience', value: '4+ Years', detail: 'Full Stack Web Apps' },
-    { label: 'Backend Exp', value: '1.5 Years', detail: 'Node / Express / MongoDB' },
+    { label: 'Backend & AI', value: 'Node + Gen AI', detail: 'Express / Mongo / RAG' },
     { label: 'Frontend Stack', value: 'React / Next', detail: 'TypeScript + RTK / Zustand' },
     { label: 'Current Focus', value: 'Sterling OMS', detail: 'Buildnetic (Singapore)' }
   ]
@@ -108,14 +108,14 @@ export const experiences = [
   },
   {
     id: 'logarithm',
-    role: 'Full Stack & Backend Engineer (1.5 Yrs Backend)',
+    role: 'Full Stack Engineer',
     company: 'Logarithm',
     location: 'Gurugram',
     period: '2024 – 2025',
     current: false,
     tech: ['Node.js', 'Express.js', 'MongoDB', 'React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'Zustand', 'REST APIs'],
     bullets: [
-      'Delivered 1.5 years of backend engineering alongside full-stack development using Node.js, Express.js, MongoDB, React.js, and Next.js.',
+      'Led full-stack development of enterprise web applications using React.js, Next.js, Node.js, Express.js, MongoDB, Redux Toolkit, and Zustand.',
       'Designed and built RESTful APIs, MongoDB schemas/aggregations, middleware validation, and role-based access control (RBAC) services.',
       'Developed eZattain, a shelter-management platform for community organizations, with modules for bed allocation, client management, resource tracking, and administrative workflows.',
       'Built the DMRC HRMS employee portal for Delhi Metro Rail Corporation: attendance tracking, leave management, employee profiles, dashboards, and workflow-based approvals.',

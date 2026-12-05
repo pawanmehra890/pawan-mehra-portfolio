@@ -34,7 +34,7 @@ export default function ExperienceSection() {
           Professional Experience
         </h2>
         <p className="mt-3 max-w-2xl text-slate-400">
-          4+ years shipping scalable Full Stack applications (including 1.5 years of Backend Engineering with Node.js, Express.js &amp; MongoDB) across enterprise OMS, civic platforms, and e-commerce.
+          4+ years shipping scalable Full Stack applications across enterprise OMS, civic platforms, e-commerce, and AI-enabled web systems.
         </p>
       </motion.div>
 
