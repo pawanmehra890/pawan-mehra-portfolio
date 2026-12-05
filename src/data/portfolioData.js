@@ -11,7 +11,7 @@ export const profile = {
   github: 'https://github.com/pawanmehra890',
   hackerrank: 'https://hackerrank.com/profile/mehrapawan070',
   summary:
-    'Full Stack Engineer with 4+ years of experience building scalable, high-performance web applications using React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB. Currently building enterprise order management solutions on IBM Sterling OMS for international clients while actively working on and learning Gen AI, LangChain, LLMs, RAG, Vector DB, and FastAPI. Pursuing BCA (Expected 2026).',
+    'Full Stack Engineer with 4+ years of experience building scalable, high-performance web applications using React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB. Currently building enterprise order management solutions on IBM Sterling OMS for international clients while actively working on and learning Gen AI, LangChain, LLMs, RAG, and Vector DB. Pursuing BCA (Expected 2026).',
   heroRoles: [
     'Full Stack Engineer',
     'React.js & Next.js Architect',
@@ -76,7 +76,7 @@ export const skillCategories = [
     title: 'Backend & Databases',
     accent: 'from-emerald-400 via-cyan-400 to-indigo-500',
     featured: true,
-    items: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'FastAPI', 'RESTful APIs']
+    items: ['Node.js', 'Express.js', 'MongoDB', 'PostgreSQL', 'RESTful APIs']
   },
   {
     id: 'ai',
@@ -84,7 +84,7 @@ export const skillCategories = [
     badge: 'Active R&D',
     accent: 'from-violet-400 via-fuchsia-400 to-cyan-400',
     featured: true,
-    items: ['Gen AI', 'LangChain', 'LLMs', 'RAG', 'Vector DB', 'FastAPI', 'Google Gemini API']
+    items: ['Gen AI', 'LangChain', 'LLMs', 'RAG', 'Vector DB', 'Google Gemini API']
   }
 ];
 
