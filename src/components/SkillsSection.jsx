@@ -42,15 +42,22 @@ function SkillCard({ cat }) {
         className={`absolute top-0 right-0 left-0 h-1 bg-gradient-to-r ${cat.accent} opacity-50 transition-opacity group-hover:opacity-100`}
       />
 
-      <div className="mb-5 flex items-center gap-3">
-        <div
-          className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${cat.accent} p-[1px]`}
-        >
-          <div className="flex h-full w-full items-center justify-center rounded-[15px] bg-[#0b101c]">
-            <Icon className="h-5 w-5 text-white" />
+      <div className="mb-5 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-3">
+          <div
+            className={`flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br ${cat.accent} p-[1px]`}
+          >
+            <div className="flex h-full w-full items-center justify-center rounded-[15px] bg-[#0b101c]">
+              <Icon className="h-5 w-5 text-white" />
+            </div>
           </div>
+          <h3 className="font-display text-lg font-semibold text-white">{cat.title}</h3>
         </div>
-        <h3 className="font-display text-lg font-semibold text-white">{cat.title}</h3>
+        {cat.badge && (
+          <span className="rounded-full border border-violet-400/30 bg-violet-400/10 px-2.5 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider text-violet-200">
+            {cat.badge}
+          </span>
+        )}
       </div>
 
       <div className="flex flex-wrap gap-2">
