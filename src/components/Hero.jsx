@@ -251,7 +251,8 @@ export default function Hero() {
                 <code>
                   <span className="text-indigo-400">export const</span>{' '}
                   <span className="text-cyan-300">pawanMehra</span> = {'{\n'}
-                  {'  '}role: <span className="text-emerald-300">&apos;Frontend Engineer&apos;</span>,{'\n'}
+                  {'  '}role: <span className="text-emerald-300">&apos;Full Stack Engineer&apos;</span>,{'\n'}
+                  {'  '}backendExp: <span className="text-emerald-300">&apos;1.5 Years&apos;</span>,{'\n'}
                   {'  '}currentCompany: <span className="text-emerald-300">&apos;Buildnetic (SG)&apos;</span>,{'\n'}
                   {'  '}domain: <span className="text-emerald-300">&apos;IBM Sterling OMS&apos;</span>,{'\n'}
                   {'  '}stack: [<span className="text-amber-300">&apos;React.js&apos;</span>,{' '}

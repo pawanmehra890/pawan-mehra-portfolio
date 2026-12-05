@@ -18,7 +18,7 @@ export default function ContactSection() {
   const [form, setForm] = useState({
     name: '',
     email: '',
-    subject: 'Frontend Engineer Opportunity',
+    subject: 'Full Stack Engineer Opportunity',
     message: ''
   });
   const [copied, setCopied] = useState('');
@@ -59,7 +59,7 @@ export default function ContactSection() {
           Ready to Join Your Engineering Team
         </h2>
         <p className="mt-3 max-w-2xl text-slate-400">
-          Open to Frontend Engineer &amp; Full-Stack React / Next.js opportunities (Remote or NCR / Hybrid). Reach out directly via email, phone, or the quick message composer below.
+          Open to Full Stack Engineer (React.js, Next.js, Node.js, Express.js, MongoDB) opportunities (Remote or NCR / Hybrid). Reach out directly via email, phone, or the quick message composer below.
         </p>
       </motion.div>
 

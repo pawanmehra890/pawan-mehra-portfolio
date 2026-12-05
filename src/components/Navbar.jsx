@@ -61,7 +61,7 @@ export default function Navbar() {
                 PAWAN MEHRA
               </span>
               <span className="font-mono text-[10px] text-cyan-300">
-                FRONTEND ENGINEER
+                FULL STACK ENGINEER
               </span>
             </div>
           </a>

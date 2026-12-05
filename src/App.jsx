@@ -25,7 +25,7 @@ export default function App() {
           <p className="font-mono">
             © {new Date().getFullYear()} PAWAN MEHRA • Built with React.js, Tailwind CSS &amp; Framer Motion
           </p>
-          <p className="font-mono text-cyan-300">Frontend Engineer • Noida, India</p>
+          <p className="font-mono text-cyan-300">Full Stack Engineer • Noida, India</p>
         </div>
       </footer>
     </div>

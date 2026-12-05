@@ -2,8 +2,8 @@ export const profile = {
   name: 'PAWAN MEHRA',
   firstName: 'Pawan',
   lastName: 'Mehra',
-  headline: 'FRONTEND ENGINEER | REACT.JS | NEXT.JS | TYPESCRIPT',
-  roleTag: 'Frontend Engineer',
+  headline: 'FULL STACK ENGINEER | REACT.JS | NEXT.JS | NODE.JS | TYPESCRIPT',
+  roleTag: 'Full Stack Engineer',
   location: 'Noida, India',
   email: 'mehrapawan070@gmail.com',
   phone: '+91 73032 62582',
@@ -11,18 +11,18 @@ export const profile = {
   github: 'https://github.com/pawanmehra890',
   hackerrank: 'https://hackerrank.com/profile/mehrapawan070',
   summary:
-    'Frontend Engineer with 4+ years of experience building scalable, high-performance web applications using React.js, Next.js, and TypeScript. Currently building order management solutions on IBM Sterling OMS for international clients. Proven expertise in REST API integration, reusable component libraries, state management (Redux Toolkit, Zustand, React Query), and performance optimization. Strong grounding in system design, accessibility, and delivering production-ready features within Agile teams. Pursuing BCA (Expected 2026).',
+    'Full Stack Engineer with 4+ years of frontend experience (React.js, Next.js, TypeScript) and 1.5 years of backend engineering experience (Node.js, Express.js, MongoDB, PostgreSQL). Currently building enterprise order management solutions on IBM Sterling OMS for international clients. Proven expertise in RESTful API design & integration, reusable component libraries, state management (Redux Toolkit, Zustand, React Query), and performance optimization. Pursuing BCA (Expected 2026).',
   heroRoles: [
+    'Full Stack Engineer',
     'React.js & Next.js Architect',
-    'TypeScript UI Engineer',
-    'IBM Sterling OMS Specialist',
-    'Node.js, Express & MongoDB'
+    'Node.js, Express & MongoDB',
+    'IBM Sterling OMS Specialist'
   ],
   quickMetrics: [
-    { label: 'Experience', value: '4+ Years', detail: 'Production Web Apps' },
-    { label: 'Current Stack', value: 'Sterling OMS', detail: 'International Clients' },
-    { label: 'State & Data', value: 'RTK / Zustand', detail: 'React Query + REST' },
-    { label: 'Education', value: 'BCA (2026)', detail: 'IGNOU • Delhi' }
+    { label: 'Total Experience', value: '4+ Years', detail: 'Full Stack Web Apps' },
+    { label: 'Backend Exp', value: '1.5 Years', detail: 'Node / Express / MongoDB' },
+    { label: 'Frontend Stack', value: 'React / Next', detail: 'TypeScript + RTK / Zustand' },
+    { label: 'Current Focus', value: 'Sterling OMS', detail: 'Buildnetic (Singapore)' }
   ]
 };
 
@@ -82,12 +82,12 @@ export const skillCategories = [
 export const experiences = [
   {
     id: 'buildnetic',
-    role: 'Software Engineer',
+    role: 'Full Stack Software Engineer',
     company: 'Buildnetic',
     location: 'Remote, Singapore',
     period: 'Jan 2026 – Present',
     current: true,
-    tech: ['React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'Zustand', 'React Query', 'IBM Sterling OMS'],
+    tech: ['React.js', 'Next.js', 'TypeScript', 'Node.js', 'Redux Toolkit', 'Zustand', 'React Query', 'IBM Sterling OMS'],
     bullets: [
       'Developing enterprise-grade Order Management System (OMS) solutions on IBM Sterling OMS for international clients.',
       'Building scalable, reusable frontend modules with React.js, Next.js, TypeScript, Redux Toolkit, Zustand, and React Query.',
@@ -95,30 +95,30 @@ export const experiences = [
       'Designing reusable component libraries and shared UI patterns to improve consistency and reduce development effort.',
       'Optimizing application performance through code splitting, lazy loading, memoization, and efficient state management.',
       'Collaborating with backend engineers, QA, and product teams in an Agile environment to deliver production-ready features.',
-      'Conducting code reviews and enforcing frontend best practices for maintainability, scalability, and accessibility.'
+      'Conducting code reviews and enforcing engineering best practices for maintainability, scalability, and accessibility.'
     ]
   },
   {
     id: 'logarithm',
-    role: 'Frontend Engineer',
+    role: 'Full Stack & Backend Engineer (1.5 Yrs Backend)',
     company: 'Logarithm',
     location: 'Gurugram',
     period: '2024 – 2025',
     current: false,
-    tech: ['React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'Zustand', 'REST APIs'],
+    tech: ['Node.js', 'Express.js', 'MongoDB', 'React.js', 'Next.js', 'TypeScript', 'Redux Toolkit', 'Zustand', 'REST APIs'],
     bullets: [
-      'Led frontend development of enterprise web applications using React.js, Next.js, Redux Toolkit, Zustand, and REST APIs.',
+      'Delivered 1.5 years of backend engineering alongside full-stack development using Node.js, Express.js, MongoDB, React.js, and Next.js.',
+      'Designed and built RESTful APIs, MongoDB schemas/aggregations, middleware validation, and role-based access control (RBAC) services.',
       'Developed eZattain, a shelter-management platform for community organizations, with modules for bed allocation, client management, resource tracking, and administrative workflows.',
       'Built the DMRC HRMS employee portal for Delhi Metro Rail Corporation: attendance tracking, leave management, employee profiles, dashboards, and workflow-based approvals.',
-      'Built the Mystery Rooms booking platform in React.js and TypeScript, owning REST API integration for reservations, slot availability, and payment-related user journeys.',
+      'Built the Mystery Rooms booking platform in React.js and TypeScript, owning end-to-end API integration for reservations, slot availability, and payment-related user journeys.',
       'Integrated AI-powered features such as heartbeat detection and facial expression analysis.',
-      'Improved performance through reusable component architecture, API optimization, lazy loading, and efficient state management with Redux Toolkit and Zustand.',
-      'Partnered with designers, backend engineers, and product managers to deliver production-ready enterprise applications.'
+      'Improved performance through reusable component architecture, API optimization, lazy loading, and efficient state management with Redux Toolkit and Zustand.'
     ]
   },
   {
     id: 'upsell',
-    role: 'Frontend Developer',
+    role: 'Full Stack / Frontend Developer',
     company: 'Upsell Ecommerce',
     location: 'Noida',
     period: '2022 – 2024',
